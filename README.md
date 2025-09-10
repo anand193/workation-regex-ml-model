@@ -39,6 +39,7 @@ Cancellation Rules – Policy for cancellations
 
 Per Person Price (Target) – Price per person for the package
 
+
 ⚙️ Approach & Methodology
 🔹 Data Cleaning & Feature Engineering
 
@@ -58,11 +59,14 @@ Average Hotel Ratings
 
 Day, Month, Year (from travel date)
 
+
 🔹 Exploratory Data Analysis (EDA)
 
 Identified trends in destinations, airlines, hotels, and pricing.
 
 Analyzed impact of travel month, hotel ratings, and sightseeing on pricing.
+
+
 
 🔹 Predictive Modeling
 
@@ -72,13 +76,14 @@ Evaluated performance using metrics such as:
 
 RMSE (Root Mean Squared Error)
 
-R² Score
+
 
 🚀 Technologies Used
 
 Python (pandas, numpy, regex, scikit-learn, xgboost, matplotlib, seaborn)
 
 Jupyter Notebook for experimentation and EDA
+
 
 📈 Results & Insights
 
@@ -87,6 +92,7 @@ Feature engineering significantly improved model performance.
 Random Forest outperformed XG Boost in predictive accuracy.
 
 Hotel ratings, number of destinations, and sightseeing places were strong predictors of package price.
+
 
 📌 Key Learnings
 
